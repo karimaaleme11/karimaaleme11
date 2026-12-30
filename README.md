@@ -1,42 +1,34 @@
 # Karima Aleme
 
-**B.Sc. Software Engineering | M.Sc. Data Science Student** *(BGU — Thesis Track: RAG, NLP & Testing)*
+**M.Sc. Student in Data Science (BGU, Thesis: RAG) · B.Sc. Software Engineering**
 
-Building production-style Python backend services, QA automation pipelines, and RAG evaluation harnesses.  
-Open to 2–3 days/week **Software Engineering, Backend, QA Automation, or Applied AI** student roles in Israel *(Be'er Sheva / Gav-Yam Negev & Tel Aviv hybrid)*.
+Building reliable Python backend services, automated testing harnesses, and retrieval-augmented generation (RAG) evaluation pipelines.  
+Focused on clean system architecture, reproducible benchmarks, and CI quality gates.
 
----
+## Featured Projects
 
-### Featured Projects
-
-| Project | Focus & Impact |
+| Project | Overview |
 | :--- | :--- |
-| [**`rag-eval-bench`**](https://github.com/karimaaleme11/rag-eval-bench) | Automated RAG regression testing, hybrid retrieval (`pgvector` + `tsvector` RRF), Redis caching, FastAPI service, and CI quality gate (52+ `pytest` tests, Docker Compose, GitHub Actions). |
-| [**`distributed-ai-agents`**](https://github.com/karimaaleme11/distributed-ai-agents) | Async multi-agent coordination system built in Python (`asyncio`) with priority-based routing and modular architecture. |
-| [**`focusflow`**](https://github.com/karimaaleme11/focusflow) | FocusFlow app (Dart) featuring test-case design, edge-case validation, and defect analysis. |
-| [**`ML-Project-Group44`**](https://github.com/karimaaleme11/ML-Project-Group44) | Collaborative machine learning notebook project. |
+| [**`rag-eval-bench`**](https://github.com/karimaaleme11/rag-eval-bench) | Production-style RAG regression testing harness with FastAPI, PostgreSQL (`pgvector` HNSW + `tsvector` GIN hybrid retrieval via RRF), Redis caching with automatic ingest invalidation, Docker Compose, GitHub Actions CI, and 52 pytest tests (~88% coverage). |
+| [**`distributed-ai-agents`**](https://github.com/karimaaleme11/distributed-ai-agents) | Asynchronous Python (`asyncio`) multi-agent coordination system with priority-based task routing, inter-agent messaging, and modular log analysis. |
+| [**`focusflow`**](https://github.com/karimaaleme11/focusflow) | Productivity platform (Dart) featuring structured test-case design, edge-case validation, and defect analysis (B.Sc. Capstone). |
+| [**`ML-Project-Group44`**](https://github.com/karimaaleme11/ML-Project-Group44) | Collaborative machine learning and feature-engineering notebook pipeline in Python (`pandas`, Jupyter). |
 
----
+## Tech Stack
 
-### Tech Stack
+- **Languages:** ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=38BDF8) ![C++](https://img.shields.io/badge/C%2B%2B-1E293B?style=flat-square&logo=cplusplus&logoColor=60A5FA) ![Java](https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=F87171) ![SQL](https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=postgresql&logoColor=93C5FD) ![Dart](https://img.shields.io/badge/Dart-1E293B?style=flat-square&logo=dart&logoColor=38BDF8) ![Bash](https://img.shields.io/badge/Bash-1E293B?style=flat-square&logo=gnubash&logoColor=4ADE80)
+- **Backend & Data:** ![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=2DD4BF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=60A5FA) ![pgvector](https://img.shields.io/badge/pgvector-1E293B?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-1E293B?style=flat-square&logo=redis&logoColor=F87171) ![asyncio](https://img.shields.io/badge/asyncio-1E293B?style=flat-square&logo=python&logoColor=38BDF8)
+- **Testing & DevOps:** ![pytest](https://img.shields.io/badge/pytest-1E293B?style=flat-square&logo=pytest&logoColor=38BDF8) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=60A5FA) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1E293B?style=flat-square&logo=githubactions&logoColor=60A5FA) ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=FB923C)
+- **AI & Data Science:** ![RAG](https://img.shields.io/badge/RAG-1E293B?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-1E293B?style=flat-square&logo=pandas&logoColor=A78BFA) ![Jupyter](https://img.shields.io/badge/Jupyter-1E293B?style=flat-square&logo=jupyter&logoColor=FB923C)
 
-- **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-- **Backend & Data:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2F%20pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Asyncio](https://img.shields.io/badge/asyncio-3776AB?style=flat-square&logo=python&logoColor=white)
-- **Testing & DevOps:** ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-- **AI / RAG:** ![RAG](https://img.shields.io/badge/Hybrid%20RAG-111827?style=flat-square) ![NLP](https://img.shields.io/badge/NLP%20%26%20Eval-111827?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
----
-
-### GitHub Activity
+## GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=karimaaleme11&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karimaaleme11&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="150" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=karimaaleme11&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" height="145" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karimaaleme11&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" height="145" alt="Top Languages" />
 </p>
 
----
+## Connect
 
-### Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![Email](https://img.shields.io/badge/Email-1E293B?style=flat-square&logo=gmail&logoColor=F87171)](mailto:your.email@example.com)
