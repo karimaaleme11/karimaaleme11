@@ -1,6 +1,6 @@
 # Karema Aleme
 
-**M.Sc. Data Science (BGU · Thesis: RAG) · B.Sc. Software Engineering (SCE)**
+**M.Sc. Data Science (BGU · Thesis: RAG, Computer vision , LLMS) · B.Sc. Software Engineering (SCE)**
 
 > I build Python backends, test harnesses, and RAG evaluation pipelines—because *"it looked great in a demo"* is not a release strategy.  
 > Focused on deterministic verification, hybrid retrieval, and turning edge cases into CI gates before production breaks.
