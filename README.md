@@ -1,4 +1,4 @@
-# Karima Aleme
+# Karema Aleme
 
 **M.Sc. Data Science (BGU · Thesis: RAG) · B.Sc. Software Engineering (SCE)**
 
